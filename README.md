@@ -3,6 +3,13 @@ No stupid questions. No invented answers.
 
 Free WordPress chatbot by [goatstudio](https://goatstudio.com). WordPress + MySQL + OpenAI; no embeddings or vector database.
 
+## The story behind askme.
+
+Read the full article on **Something Works**.
+
+- **English** · [I Built an AI Chatbot with Just WordPress and MySQL. Where’s the Vector Database?](https://somethingworks.ai/en/wordpress-ai-chatbot-without-vector-database/)
+- **繁體中文** · [我做了一個 AI 聊天機器人，只用了 WordPress 和 MySQL。向量資料庫呢？](https://somethingworks.ai/zh-hant/wordpress-ai-chatbot-without-vector-database-zh/)
+
 ## Install on staging
 1. Upload the ZIP in Plugins > Add New > Upload Plugin and activate.
 2. Open askme. > Settings. Set an OpenAI API key and compatible Chat Completions model (default gpt-6-luna). Alternatively define ASKME_OPENAI_KEY in wp-config.php. Keys entered in admin are stored in WordPress options, not encrypted.
